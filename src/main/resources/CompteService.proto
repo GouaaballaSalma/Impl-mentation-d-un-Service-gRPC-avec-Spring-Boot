@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "com.ma.tp8.grpc2.stubs";
+option java_multiple_files = true;
+
+message CompteRequest {
+    int32 id = 1;
+}
+
+message CompteResponse {
+    int32 id = 1;
+    double solde = 2;
+}
+
+service CompteService {
+    rpc getCompteById (CompteRequest) returns (CompteResponse);
+}
